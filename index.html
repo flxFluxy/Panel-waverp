@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wave | WL — Staff</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<div id="login" class="login-screen hidden"><div class="login-card"><div class="wave-logo">W</div><h1>Wave | WL</h1><p>Connecte-toi avec ton compte Discord pour accéder au panel staff.</p><a class="primary btn" href="/auth/discord">Continuer avec Discord</a></div></div>
+<div id="app" class="shell hidden">
+<button id="mobileMenu" class="mobile-menu" aria-label="Ouvrir le menu" aria-expanded="false">☰ <span>Menu</span></button>
+<div id="sidebarBackdrop" class="sidebar-backdrop"></div>
+<aside class="sidebar">
+  <div class="brand"><div class="wave-logo small">W</div><b>Wave | WL</b></div>
+  <div class="search">⌕ <input id="navSearch" placeholder="Rechercher..."></div>
+  <nav id="nav">
+    <small>PROJET</small>
+    <button class="nav-item active" data-page="dashboard">Tableau de bord</button>
+    <button class="nav-item" data-page="staff">Staff</button>
+    <button class="nav-item" data-page="reglement">Règlement</button>
+    <button class="nav-item" data-page="roles">Organisation du Staff</button>
+    <small>TRAVAIL</small>
+    <button class="nav-item" data-page="agenda">Agenda</button>
+    <button class="nav-item" data-page="boards">To do list</button>
+    <button class="nav-item" data-page="notes">Notes</button>
+    <button class="nav-item" data-page="suggestions">Suggestions</button>
+    <button class="nav-item" data-page="forms">Formulaires</button>
+    <button class="nav-item" data-page="docs">Documentation</button>
+    <small>SUIVI</small>
+    <button class="nav-item" data-page="followup">Suivi du staff</button>
+    <button class="nav-item" data-page="reports">Comptes rendus</button>
+    <button class="nav-item" data-page="integration">Embed</button>
+    <button class="nav-item" data-page="hr">Rapport RH</button>
+    <button class="nav-item" data-page="logs">Logs</button>
+    <button class="nav-item" data-page="management">Gestion</button>
+  </nav>
+  <div class="sidebar-bottom">
+    <div id="profile"></div>
+    <button id="themeToggle" class="nav-item theme-toggle" type="button" aria-label="Activer le thème clair"><span class="theme-icon">☼</span><span class="theme-label">Thème clair</span></button>
+    <button id="logout" class="nav-item logout-item">⏻ <span>Déconnexion</span></button>
+  </div>
+</aside>
+<main class="main">
+<header class="app-topbar">
+  <div class="topbar-context"><span class="topbar-dot"></span> Espace administration <span class="topbar-divider">/</span> <span id="topbarPage">Tableau de bord</span></div>
+  <button type="button" class="topbar-user profile-trigger" data-action="profile-self" title="Ouvrir mon profil"><span class="notification-icon">♧</span><span class="topbar-avatar" id="topbarAvatar">W</span><span class="topbar-identity"><b id="topbarName">Staff</b><small id="topbarRole">Administration</small></span></button>
+</header>
+<header class="top-banner"><div><div class="hero-copy"><span class="hero-eyebrow">CENTRE DE GESTION • WHITELIST</span><h1>Wave <i>|</i> WL</h1><span id="welcome">Bienvenue dans ton espace de gestion</span></div><div class="hero-mark" aria-hidden="true"><span>W</span></div></div><span class="status">Actif</span></header><section id="content"></section></main>
+</div>
+<div id="toast" class="toast"></div><script src="/app.js"></script></body></html>
